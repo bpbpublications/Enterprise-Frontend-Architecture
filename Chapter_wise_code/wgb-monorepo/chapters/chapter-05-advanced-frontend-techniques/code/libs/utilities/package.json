@@ -1,0 +1,11 @@
+{
+  "name": "@wgb/utilities",
+  "version": "0.1.0",
+  "description": "Framework-agnostic helpers shared across WGB apps: formatting, validation, and a small fetch wrapper. Plain TypeScript on purpose - see Chapter 2 (\"Library-based project approach\").",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {},
+  "dependencies": {}
+}

@@ -1,0 +1,30 @@
+# Chapter 4 / Chapter 9: performance and accessibility budgets enforced at
+# the PR stage, not discovered later in staging. See lighthouserc.json for
+# the actual thresholds and docs/deployment-standards.md's "the pipeline
+# does not merely deliver code; it enforces policies" note.
+name: Lighthouse CI (marketing-site)
+
+on:
+  pull_request:
+    paths:
+      - 'apps/marketing-site/**'
+      - 'libs/design-system/**'
+      - 'libs/utilities/**'
+      - 'lighthouserc.json'
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - run: npm ci
+      - run: npx nx build marketing-site
+
+      - name: Run Lighthouse CI
+        run: npx @lhci/cli@0.14 autorun

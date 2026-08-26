@@ -1,0 +1,26 @@
+{
+  "name": "customer-portal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WGB Customer Portal - React 18 + Redux Toolkit + Vite. See Chapter 2 for the framework rationale and Chapter 7/8/9 for how this grows into the full banking experience.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.24.1",
+    "@reduxjs/toolkit": "2.2.6",
+    "react-redux": "9.1.2",
+    "web-vitals": "4.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.1",
+    "vite": "5.3.3",
+    "typescript": "5.6.3"
+  }
+}

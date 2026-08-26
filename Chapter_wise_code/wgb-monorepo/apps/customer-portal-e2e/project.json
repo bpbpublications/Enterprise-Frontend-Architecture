@@ -1,0 +1,23 @@
+{
+  "name": "customer-portal-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/customer-portal-e2e/src",
+  "tags": ["scope:customer-portal", "type:e2e"],
+  "implicitDependencies": ["customer-portal"],
+  "targets": {
+    "e2e": {
+      "executor": "@nx/cypress:cypress",
+      "options": {
+        "cypressConfig": "apps/customer-portal-e2e/cypress.config.ts",
+        "devServerTarget": "customer-portal:serve",
+        "testingType": "e2e"
+      },
+      "configurations": {
+        "ci": {
+          "devServerTarget": "customer-portal:serve:production"
+        }
+      }
+    }
+  }
+}

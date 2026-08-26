@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "nrwl.angular-console",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "angular.ng-template",
+    "orta.vscode-jest",
+    "firsttris.vscode-jest-runner",
+    "styled-components.vscode-styled-components"
+  ]
+}

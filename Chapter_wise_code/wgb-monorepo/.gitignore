@@ -1,0 +1,13 @@
+node_modules
+dist
+tmp
+.nx/cache
+.nx/workspace-data
+.angular/cache
+.next
+storybook-static
+coverage
+*.log
+.env
+.env.local
+.DS_Store

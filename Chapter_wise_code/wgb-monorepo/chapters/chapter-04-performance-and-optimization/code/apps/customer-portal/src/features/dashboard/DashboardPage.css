@@ -1,0 +1,23 @@
+.wgb-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--wgb-space-4, 16px);
+  margin: var(--wgb-space-6, 24px) 0;
+}
+
+.wgb-dashboard-grid__balance {
+  font-size: var(--wgb-font-size-2xl, 24px);
+  font-weight: 700;
+  margin: 0;
+}
+
+.wgb-dashboard-grid__type {
+  margin: var(--wgb-space-1, 4px) 0 0;
+  color: var(--wgb-color-neutral-slate-600, #4b5768);
+  text-transform: capitalize;
+  font-size: var(--wgb-font-size-sm, 14px);
+}
+
+.wgb-dashboard-activity {
+  max-width: 480px;
+}

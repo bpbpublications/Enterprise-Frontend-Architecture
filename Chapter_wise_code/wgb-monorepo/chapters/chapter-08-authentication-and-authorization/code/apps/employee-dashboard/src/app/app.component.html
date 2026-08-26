@@ -1,0 +1,39 @@
+@if (auth.status() === 'authenticated') {
+  <div class="shell">
+    <header class="shell__header">
+      <div class="shell__brand">
+        <img src="favicon.svg" alt="" width="28" height="28" />
+        <span>WGB &middot; Employee Dashboard</span>
+      </div>
+      <div class="shell__header-actions">
+        @if (auth.session(); as session) {
+          <span class="shell__user">{{ session.user.displayName }}</span>
+        }
+        <button type="button" class="shell__nav-toggle" (click)="signOut()">Sign out</button>
+        <button
+          type="button"
+          class="shell__nav-toggle"
+          (click)="toggleNav()"
+          [attr.aria-pressed]="isNavCollapsed()"
+        >
+          {{ isNavCollapsed() ? 'Expand nav' : 'Collapse nav' }}
+        </button>
+      </div>
+    </header>
+
+    <div class="shell__body">
+      <nav class="shell__nav" [class.shell__nav--collapsed]="isNavCollapsed()" aria-label="Primary">
+        <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }">
+          Dashboard
+        </a>
+        <a routerLink="/cases" routerLinkActive="is-active">Customer Cases</a>
+      </nav>
+
+      <main class="shell__content">
+        <router-outlet />
+      </main>
+    </div>
+  </div>
+} @else {
+  <router-outlet />
+}

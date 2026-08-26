@@ -1,0 +1,6 @@
+[
+  { "id": "cus_001", "firstName": "Maria", "lastName": "Alvarez", "email": "maria.alvarez@example.com", "region": "us" },
+  { "id": "cus_002", "firstName": "Daniel", "lastName": "Okafor", "email": "daniel.okafor@example.com", "region": "eu" },
+  { "id": "cus_003", "firstName": "Priya", "lastName": "Nair", "email": "priya.nair@example.com", "region": "apac" },
+  { "id": "cus_004", "firstName": "Tom", "lastName": "Whitfield", "email": "tom.whitfield@example.com", "region": "us" }
+]

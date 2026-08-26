@@ -1,0 +1,41 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "bundler",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@wgb/design-system": ["libs/design-system/src/index.ts"],
+      "@wgb/design-system/react": ["libs/design-system/src/react/index.ts"],
+      "@wgb/design-system/tokens": ["libs/design-system/src/tokens/index.ts"],
+      "@wgb/utilities": ["libs/utilities/src/index.ts"],
+      "@wgb/sample-data": ["libs/sample-data/src/index.ts"],
+      "@wgb/data-access": ["libs/data-access/src/index.ts"],
+      "@wgb/feature-flags": ["libs/feature-flags/src/index.ts"],
+      "@wgb/feature-flags/react": ["libs/feature-flags/src/react/index.ts"],
+      "@wgb/feature-flags/angular": ["libs/feature-flags/src/angular/index.ts"],
+      "@wgb/token-service": ["libs/auth/token-service/src/index.ts"],
+      "@wgb/auth-react": ["libs/auth/react-auth/src/index.ts"],
+      "@wgb/auth-angular": ["libs/auth/angular-auth/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp", "dist"]
+}

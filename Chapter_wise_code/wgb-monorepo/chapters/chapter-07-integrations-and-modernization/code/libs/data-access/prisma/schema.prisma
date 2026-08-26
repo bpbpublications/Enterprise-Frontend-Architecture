@@ -1,0 +1,89 @@
+// WGB's core banking data model. Mirrors libs/sample-data/src/types.ts
+// deliberately - the mock fixtures and the real database describe the same
+// entities, so Chapter 3's mock data can seed this schema without a
+// translation layer. SQLite chosen specifically because it's a single file
+// (prisma/wgb.db) - a reader can run this whole chapter with zero external
+// services to install or configure, per the book's emphasis on WGB
+// examples being runnable, not just described.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../node_modules/.prisma/client"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Customer {
+  id        String   @id
+  firstName String
+  lastName  String
+  email     String   @unique
+  region    String // "us" | "eu" | "apac" - see @wgb/sample-data's WgbRegion
+  accounts  Account[]
+  offers    Offer[]
+  cases     CustomerCase[]
+}
+
+model Account {
+  id                   String        @id
+  customerId           String
+  customer             Customer      @relation(fields: [customerId], references: [id])
+  nickname             String
+  type                 String // "checking" | "savings" | "credit-card"
+  balanceInMinorUnits  Int
+  currency             String
+  region               String
+  transactions         Transaction[]
+
+  @@index([customerId])
+}
+
+model Transaction {
+  id                     String   @id
+  accountId              String
+  account                Account  @relation(fields: [accountId], references: [id])
+  merchantOrCounterparty String
+  amountInMinorUnits     Int
+  type                   String // "debit" | "credit"
+  status                 String // "posted" | "pending" | "failed"
+  postedAt               DateTime
+
+  @@index([accountId])
+}
+
+model Offer {
+  id          String   @id
+  customerId  String
+  customer    Customer @relation(fields: [customerId], references: [id])
+  title       String
+  description String
+  category    String
+  expiresAt   DateTime
+
+  @@index([customerId])
+}
+
+model Employee {
+  id          String         @id
+  displayName String
+  role        String
+  branch      String
+  cases       CustomerCase[]
+}
+
+model CustomerCase {
+  id                 String   @id
+  customerId         String
+  customer           Customer @relation(fields: [customerId], references: [id])
+  subject            String
+  status             String // "open" | "pending" | "resolved"
+  assignedEmployeeId String
+  assignedEmployee   Employee @relation(fields: [assignedEmployeeId], references: [id])
+  updatedAt          DateTime
+
+  @@index([customerId])
+  @@index([assignedEmployeeId])
+}

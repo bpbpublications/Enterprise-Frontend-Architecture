@@ -1,0 +1,6 @@
+[
+  { "id": "case_001", "customerId": "cus_001", "subject": "Dispute: duplicate charge at Greenline Grocers", "status": "open", "assignedEmployeeId": "emp_001", "updatedAt": "2026-07-27T15:00:00Z" },
+  { "id": "case_002", "customerId": "cus_002", "subject": "Request to increase WGB Platinum Credit limit", "status": "pending", "assignedEmployeeId": "emp_003", "updatedAt": "2026-07-26T12:30:00Z" },
+  { "id": "case_003", "customerId": "cus_003", "subject": "Update mailing address for new home", "status": "resolved", "assignedEmployeeId": "emp_004", "updatedAt": "2026-07-20T09:15:00Z" },
+  { "id": "case_004", "customerId": "cus_004", "subject": "Failed recurring payment on Streaming Plus", "status": "open", "assignedEmployeeId": "emp_002", "updatedAt": "2026-07-27T08:05:00Z" }
+]

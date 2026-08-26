@@ -1,0 +1,49 @@
+<section class="cases">
+  <h1>Customer Cases</h1>
+  <p>Open and pending cases across all branches. Sample data - see Chapter 3.</p>
+
+  <label for="case-search">Search by subject</label>
+  <input
+    id="case-search"
+    type="search"
+    placeholder="e.g. dispute, credit limit…"
+    [formControl]="searchControl"
+  />
+
+  @if (isLoading()) {
+    <p>Loading cases…</p>
+  } @else if (rows().length === 0) {
+    <p>No matching open cases.</p>
+  } @else {
+    <table class="cases__table">
+      <thead>
+        <tr>
+          <th scope="col">Subject</th>
+          <th scope="col">Customer</th>
+          @if (isAssigneeColumnEnabled) {
+            <th scope="col">Assigned to</th>
+          }
+          <th scope="col">Status</th>
+          <th scope="col">Updated</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (row of rows(); track row.id) {
+          <tr>
+            <td>{{ row.subject }}</td>
+            <td>{{ row.customerName }}</td>
+            @if (isAssigneeColumnEnabled) {
+              <td>{{ row.employeeName }}</td>
+            }
+            <td>
+              <span class="cases__status" [attr.data-status]="row.status">
+                {{ row.status | titlecase }}
+              </span>
+            </td>
+            <td>{{ row.updatedAt | date: 'MMM d, h:mm a' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</section>

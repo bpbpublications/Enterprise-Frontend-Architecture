@@ -1,0 +1,34 @@
+{
+  "name": "customer-portal",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/customer-portal/src",
+  "tags": ["scope:customer-portal", "type:app", "scope:react"],
+  "targets": {
+    "build": {
+      "executor": "@nx/vite:build",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/customer-portal"
+      }
+    },
+    "serve": {
+      "executor": "@nx/vite:dev-server",
+      "options": {
+        "buildTarget": "customer-portal:build"
+      }
+    },
+    "lint": { "executor": "@nx/eslint:lint" },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "options": { "jestConfig": "apps/customer-portal/jest.config.ts" }
+    },
+    "e2e": {
+      "executor": "@nx/cypress:cypress",
+      "options": {
+        "cypressConfig": "apps/customer-portal-e2e/cypress.config.ts",
+        "devServerTarget": "customer-portal:serve"
+      }
+    }
+  }
+}

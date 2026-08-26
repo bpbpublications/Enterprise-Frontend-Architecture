@@ -1,0 +1,10 @@
+[
+  { "id": "acc_001", "customerId": "cus_001", "nickname": "Everyday Checking", "type": "checking", "balanceInMinorUnits": 348212, "currency": "USD", "region": "us" },
+  { "id": "acc_002", "customerId": "cus_001", "nickname": "Rainy Day Savings", "type": "savings", "balanceInMinorUnits": 1250000, "currency": "USD", "region": "us" },
+  { "id": "acc_003", "customerId": "cus_002", "nickname": "Main Account", "type": "checking", "balanceInMinorUnits": 219930, "currency": "EUR", "region": "eu" },
+  { "id": "acc_004", "customerId": "cus_002", "nickname": "WGB Platinum Credit", "type": "credit-card", "balanceInMinorUnits": -84210, "currency": "EUR", "region": "eu" },
+  { "id": "acc_005", "customerId": "cus_003", "nickname": "Everyday Checking", "type": "checking", "balanceInMinorUnits": 562340, "currency": "SGD", "region": "apac" },
+  { "id": "acc_006", "customerId": "cus_003", "nickname": "Goal: New Home", "type": "savings", "balanceInMinorUnits": 4200000, "currency": "SGD", "region": "apac" },
+  { "id": "acc_007", "customerId": "cus_004", "nickname": "Everyday Checking", "type": "checking", "balanceInMinorUnits": 95410, "currency": "USD", "region": "us" },
+  { "id": "acc_008", "customerId": "cus_004", "nickname": "WGB Platinum Credit", "type": "credit-card", "balanceInMinorUnits": -132050, "currency": "USD", "region": "us" }
+]

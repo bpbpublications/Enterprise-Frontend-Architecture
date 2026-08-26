@@ -1,0 +1,6 @@
+[
+  { "id": "emp_001", "displayName": "Rachel Kim", "role": "relationship-manager", "branch": "Downtown Metro" },
+  { "id": "emp_002", "displayName": "Samuel Osei", "role": "teller", "branch": "Downtown Metro" },
+  { "id": "emp_003", "displayName": "Lena Fischer", "role": "ops-admin", "branch": "Berlin Mitte" },
+  { "id": "emp_004", "displayName": "Arjun Mehta", "role": "relationship-manager", "branch": "Marina Bay" }
+]

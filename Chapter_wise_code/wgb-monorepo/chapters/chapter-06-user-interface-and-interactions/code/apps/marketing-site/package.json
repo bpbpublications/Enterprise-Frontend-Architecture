@@ -1,0 +1,23 @@
+{
+  "name": "marketing-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WGB public marketing/informational site - Next.js App Router, SSR for SEO. See Chapter 2 for why this is Next.js rather than the customer-portal's plain Vite+React setup, and Chapter 4 for the caching/rendering strategy.",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/node": "20.14.9",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0"
+  }
+}

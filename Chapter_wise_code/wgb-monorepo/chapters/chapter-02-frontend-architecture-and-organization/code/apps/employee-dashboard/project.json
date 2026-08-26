@@ -1,0 +1,53 @@
+{
+  "name": "employee-dashboard",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/employee-dashboard/src",
+  "prefix": "wgb",
+  "tags": ["scope:employee-dashboard", "type:app", "scope:angular"],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/employee-dashboard",
+        "index": "apps/employee-dashboard/src/index.html",
+        "browser": "apps/employee-dashboard/src/main.ts",
+        "tsConfig": "apps/employee-dashboard/tsconfig.app.json",
+        "styles": ["apps/employee-dashboard/src/styles.scss"]
+      },
+      "configurations": {
+        "production": {
+          "budgets": [{ "type": "initial", "maximumWarning": "500kb", "maximumError": "1mb" }],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production"
+    },
+    "serve": {
+      "executor": "@angular-devkit/build-angular:dev-server",
+      "options": { "port": 4201 },
+      "configurations": {
+        "production": { "buildTarget": "employee-dashboard:build:production" },
+        "development": { "buildTarget": "employee-dashboard:build:development" }
+      },
+      "defaultConfiguration": "development"
+    },
+    "lint": { "executor": "@nx/eslint:lint" },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "options": { "jestConfig": "apps/employee-dashboard/jest.config.ts" }
+    },
+    "e2e": {
+      "executor": "@nx/cypress:cypress",
+      "options": {
+        "cypressConfig": "apps/employee-dashboard-e2e/cypress.config.ts",
+        "devServerTarget": "employee-dashboard:serve"
+      }
+    }
+  }
+}

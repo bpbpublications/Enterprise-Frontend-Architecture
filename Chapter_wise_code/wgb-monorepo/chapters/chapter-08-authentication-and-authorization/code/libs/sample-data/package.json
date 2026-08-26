@@ -1,0 +1,9 @@
+{
+  "name": "@wgb/sample-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Realistic-looking WGB sample data (customers, accounts, transactions, offers, employees, cases) as JSON. Used two ways: as in-memory fixtures for the Chapter 3 mock API layer, and as the seed source for the real SQLite database in Chapter 7 - one dataset, not two.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

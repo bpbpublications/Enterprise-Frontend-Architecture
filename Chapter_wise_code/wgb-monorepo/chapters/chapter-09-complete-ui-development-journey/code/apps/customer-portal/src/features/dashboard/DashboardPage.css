@@ -1,0 +1,80 @@
+.wgb-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--wgb-space-4, 16px);
+  margin: var(--wgb-space-6, 24px) 0;
+}
+
+.wgb-dashboard-grid__balance {
+  font-size: var(--wgb-font-size-2xl, 24px);
+  font-weight: 700;
+  margin: 0;
+}
+
+.wgb-dashboard-grid__type {
+  margin: var(--wgb-space-1, 4px) 0 0;
+  color: var(--wgb-color-neutral-slate-600, #4b5768);
+  text-transform: capitalize;
+  font-size: var(--wgb-font-size-sm, 14px);
+}
+
+.wgb-dashboard-activity {
+  max-width: 480px;
+}
+
+.wgb-dashboard-legacy-note {
+  margin-top: var(--wgb-space-6, 24px);
+  font-size: var(--wgb-font-size-xs, 12px);
+  color: var(--wgb-color-neutral-slate-600, #4b5768);
+  max-width: 480px;
+}
+
+.wgb-legacy-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--wgb-color-brand-navy-700, #123362);
+  text-decoration: underline;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Chapter 9: inline account nickname editor, styled to sit inside a Card's
+   <h3> title slot without looking like a form until it needs to. */
+.wgb-account-nickname-editor__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wgb-space-1, 4px);
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  font-weight: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.wgb-account-nickname-editor__trigger:hover .wgb-account-nickname-editor__pencil,
+.wgb-account-nickname-editor__trigger:focus-visible .wgb-account-nickname-editor__pencil {
+  opacity: 1;
+}
+
+.wgb-account-nickname-editor__pencil {
+  font-size: var(--wgb-font-size-sm, 14px);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.wgb-account-nickname-editor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wgb-space-2, 8px);
+  min-width: 200px;
+}
+
+.wgb-account-nickname-editor__actions {
+  display: flex;
+  gap: var(--wgb-space-2, 8px);
+}

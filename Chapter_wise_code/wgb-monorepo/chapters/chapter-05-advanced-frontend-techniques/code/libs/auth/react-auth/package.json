@@ -1,0 +1,9 @@
+{
+  "name": "@wgb/auth-react",
+  "version": "0.1.0",
+  "description": "OAuth2/OIDC + JWT session handling for customer-portal. Session contract defined in Chapter 2; full implementation (token refresh, reuse detection, RBAC hooks) built out in Chapter 8.",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

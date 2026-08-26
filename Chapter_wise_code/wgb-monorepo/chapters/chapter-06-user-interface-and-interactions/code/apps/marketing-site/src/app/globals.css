@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+  color: var(--wgb-color-neutral-ink-900, #0f172a);
+  background-color: var(--wgb-color-neutral-white, #fff);
+}

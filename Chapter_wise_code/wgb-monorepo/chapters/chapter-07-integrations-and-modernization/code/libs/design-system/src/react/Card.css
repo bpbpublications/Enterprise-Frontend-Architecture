@@ -1,0 +1,24 @@
+.wgb-card {
+  background-color: var(--wgb-color-neutral-white, #fff);
+  border: 1px solid var(--wgb-color-neutral-slate-200, #e2e6ea);
+  border-radius: var(--wgb-radius-lg, 12px);
+  box-shadow: var(--wgb-elevation-1, 0 1px 2px rgba(15, 23, 42, 0.06));
+}
+
+.wgb-card--padded {
+  padding: var(--wgb-space-6, 24px);
+}
+
+.wgb-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--wgb-space-4, 16px);
+}
+
+.wgb-card__title {
+  margin: 0;
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+  font-size: var(--wgb-font-size-lg, 18px);
+  color: var(--wgb-color-neutral-ink-900, #0f172a);
+}

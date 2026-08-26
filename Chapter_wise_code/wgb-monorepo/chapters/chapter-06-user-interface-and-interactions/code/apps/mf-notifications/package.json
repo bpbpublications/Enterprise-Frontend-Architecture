@@ -1,0 +1,22 @@
+{
+  "name": "mf-notifications",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A standalone micro frontend exposing a NotificationsBell component via Module Federation. Owned independently of customer-portal - it can be built, tested, and deployed on its own schedule, and customer-portal loads whatever version is live at runtime. See Chapter 5.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4210",
+    "build": "vite build",
+    "preview": "vite preview --port 4210"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@originjs/vite-plugin-federation": "1.3.6",
+    "@vitejs/plugin-react": "4.3.1",
+    "vite": "5.3.3",
+    "typescript": "5.6.3"
+  }
+}

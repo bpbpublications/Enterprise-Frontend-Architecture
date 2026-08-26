@@ -1,0 +1,50 @@
+.wgb-transaction-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--wgb-space-3, 12px) 0;
+  border-bottom: 1px solid var(--wgb-color-neutral-slate-200, #e2e6ea);
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+}
+
+.wgb-transaction-row:last-child {
+  border-bottom: none;
+}
+
+.wgb-transaction-row__details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wgb-transaction-row__counterparty {
+  font-weight: 600;
+  color: var(--wgb-color-neutral-ink-900, #0f172a);
+}
+
+.wgb-transaction-row__meta {
+  font-size: var(--wgb-font-size-xs, 12px);
+  color: var(--wgb-color-neutral-slate-600, #4b5768);
+}
+
+.wgb-transaction-row__amount {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.wgb-transaction-row__amount--credit {
+  color: var(--wgb-color-semantic-success-600, #1e8e5a);
+}
+
+.wgb-transaction-row__amount--debit {
+  color: var(--wgb-color-neutral-ink-900, #0f172a);
+}
+
+.wgb-transaction-row[data-status='pending'] .wgb-transaction-row__meta {
+  color: var(--wgb-color-semantic-warning-600, #b8860b);
+}
+
+.wgb-transaction-row[data-status='failed'] .wgb-transaction-row__amount {
+  color: var(--wgb-color-semantic-danger-600, #c4322f);
+  text-decoration: line-through;
+}

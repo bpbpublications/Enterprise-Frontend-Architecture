@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+
+# Runs lint-staged (ESLint + Prettier on the staged diff only) before every
+# commit - see docs/coding-standards.md, "Commit hooks with Husky +
+# Lint-Staged... prevents bad code from entering the repo" (Chapter 9).
+npx lint-staged

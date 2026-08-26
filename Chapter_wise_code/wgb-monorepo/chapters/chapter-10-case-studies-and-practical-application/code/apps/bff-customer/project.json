@@ -1,0 +1,26 @@
+{
+  "name": "bff-customer",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/bff-customer/src",
+  "tags": ["scope:bff-customer", "type:api"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/bff-customer",
+        "main": "apps/bff-customer/src/main.ts",
+        "tsConfig": "apps/bff-customer/tsconfig.app.json",
+        "platform": "node",
+        "bundle": true,
+        "thirdParty": true
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsx watch apps/bff-customer/src/main.ts" }
+    },
+    "lint": { "executor": "@nx/eslint:lint" }
+  }
+}

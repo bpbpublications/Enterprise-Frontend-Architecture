@@ -1,0 +1,46 @@
+# WGB CI pipeline
+#
+# Reference: Chapter 2 ("Frontend Architecture and Organization") selects GitHub Actions
+# for CI/CD specifically because it integrates with Nx's affected-graph and supports
+# parallel task execution. Chapter 3 ("Development Workflow and Tooling") covers the
+# lint / test / build stages this pipeline runs. See docs/deployment-standards.md.
+name: WGB CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  affected:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - run: npm ci
+
+      - uses: nrwl/nx-set-shas@v4
+
+      - name: Lint affected projects
+        run: npx nx affected --target=lint --parallel=3
+
+      - name: Test affected projects
+        run: npx nx affected --target=test --parallel=3 --configuration=ci
+
+      - name: Build affected projects
+        run: npx nx affected --target=build --parallel=3
+
+      - name: E2E affected projects
+        run: npx nx affected --target=e2e --parallel=1
+        continue-on-error: false

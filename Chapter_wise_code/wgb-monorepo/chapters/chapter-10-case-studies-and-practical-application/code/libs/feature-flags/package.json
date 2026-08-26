@@ -1,0 +1,17 @@
+{
+  "name": "@wgb/feature-flags",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chapter 10's feature flag system: a single owner/default/rollout/removal-date registry, plus a React context binding and an Angular InjectionToken binding, matching docs/deployment-standards.md section 6 exactly - flags live behind a centralized service, never as inline `if (flagX)` conditionals scattered through components.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "react": "^18.3.1",
+    "@angular/core": "^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "@angular/core": { "optional": true }
+  }
+}

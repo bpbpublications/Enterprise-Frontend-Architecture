@@ -1,0 +1,18 @@
+/* Global reset + baseline. Token-driven values (colors, spacing) are
+   injected as CSS custom properties at runtime by applyWgbThemeToDocument()
+   in main.ts, so nothing here hardcodes a WGB brand color. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+}
+
+a {
+  color: inherit;
+}

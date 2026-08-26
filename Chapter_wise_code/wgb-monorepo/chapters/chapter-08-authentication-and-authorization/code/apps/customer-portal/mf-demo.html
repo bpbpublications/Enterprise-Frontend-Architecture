@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WGB Customer Portal — Module Federation demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <!--
+      Deliberately a separate entry point from index.html, built only via
+      vite.config.mf.ts. Keeping federation code out of the everyday
+      index.html/main.tsx build means an mf-notifications outage or a
+      federation misconfiguration can never break the real app - see
+      chapters/chapter-05-advanced-frontend-techniques/README.md.
+    -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.mf.tsx"></script>
+  </body>
+</html>

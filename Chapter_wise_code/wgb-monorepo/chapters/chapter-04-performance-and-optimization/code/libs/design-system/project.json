@@ -1,0 +1,30 @@
+{
+  "name": "design-system",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/design-system/src",
+  "tags": ["scope:shared", "type:ui", "scope:react"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/design-system",
+        "main": "libs/design-system/src/index.ts",
+        "tsConfig": "libs/design-system/tsconfig.lib.json"
+      }
+    },
+    "storybook": {
+      "executor": "@nx/storybook:storybook",
+      "options": {
+        "configDir": "libs/design-system/.storybook",
+        "port": 4400
+      }
+    },
+    "lint": { "executor": "@nx/eslint:lint" },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "options": { "jestConfig": "libs/design-system/jest.config.ts" }
+    }
+  }
+}

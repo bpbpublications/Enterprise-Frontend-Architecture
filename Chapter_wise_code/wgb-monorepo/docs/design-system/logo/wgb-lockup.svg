@@ -1,0 +1,37 @@
+<svg width="420" height="120" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wgbLockupTitle">
+  <title id="wgbLockupTitle">World Global Bank</title>
+  <defs>
+    <linearGradient id="wgbShieldFillL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#123362"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0,0)">
+    <path d="M60 6 L104 20 V54 C104 84 86 104 60 114 C34 104 16 84 16 54 V20 Z"
+          fill="url(#wgbShieldFillL)"/>
+    <clipPath id="wgbShieldClipL">
+      <path d="M60 6 L104 20 V54 C104 84 86 104 60 114 C34 104 16 84 16 54 V20 Z"/>
+    </clipPath>
+    <g clip-path="url(#wgbShieldClipL)" stroke="#D4AF37" stroke-width="1.6" fill="none" opacity="0.9">
+      <circle cx="60" cy="56" r="30"/>
+      <ellipse cx="60" cy="56" rx="12" ry="30"/>
+      <ellipse cx="60" cy="56" rx="30" ry="12"/>
+      <line x1="30" y1="56" x2="90" y2="56"/>
+    </g>
+    <g fill="#D4AF37">
+      <rect x="42" y="84" width="6" height="10" rx="1"/>
+      <rect x="54" y="78" width="6" height="16" rx="1"/>
+      <rect x="66" y="72" width="6" height="22" rx="1"/>
+    </g>
+  </g>
+
+  <g font-family="'Inter', 'Segoe UI', Arial, sans-serif">
+    <text x="132" y="58" font-size="30" font-weight="700" fill="#0B2545" letter-spacing="0.5">
+      World Global <tspan fill="#D4AF37">Bank</tspan>
+    </text>
+    <text x="133" y="80" font-size="13" font-weight="500" fill="#4B5768" letter-spacing="3">
+      ENTERPRISE DIGITAL BANKING
+    </text>
+  </g>
+</svg>

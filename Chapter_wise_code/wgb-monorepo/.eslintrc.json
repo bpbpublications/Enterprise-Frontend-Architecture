@@ -1,0 +1,42 @@
+{
+  "root": true,
+  "ignorePatterns": ["**/*"],
+  "plugins": ["@nx"],
+  "overrides": [
+    {
+      "files": ["*.ts", "*.tsx", "*.js", "*.jsx"],
+      "rules": {
+        "@nx/enforce-module-boundaries": [
+          "error",
+          {
+            "enforceBuildableLibDependency": true,
+            "allow": [],
+            "depConstraints": [
+              { "sourceTag": "scope:customer-portal", "onlyDependOnLibsWithTags": ["scope:shared", "scope:react", "scope:customer-portal"] },
+              { "sourceTag": "scope:employee-dashboard", "onlyDependOnLibsWithTags": ["scope:shared", "scope:angular", "scope:employee-dashboard"] },
+              { "sourceTag": "scope:marketing-site", "onlyDependOnLibsWithTags": ["scope:shared", "scope:react", "scope:marketing-site"] },
+              { "sourceTag": "scope:shared", "onlyDependOnLibsWithTags": ["scope:shared"] }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["*.ts", "*.tsx"],
+      "extends": ["plugin:@nx/typescript"],
+      "rules": {
+        "no-console": ["warn", { "allow": ["warn", "error"] }],
+        "@typescript-eslint/no-explicit-any": "warn",
+        "@typescript-eslint/explicit-module-boundary-types": "off"
+      }
+    },
+    {
+      "files": ["*.js", "*.jsx"],
+      "extends": ["plugin:@nx/javascript"]
+    },
+    {
+      "files": ["*.spec.ts", "*.spec.tsx", "*.cy.ts"],
+      "env": { "jest": true }
+    }
+  ]
+}

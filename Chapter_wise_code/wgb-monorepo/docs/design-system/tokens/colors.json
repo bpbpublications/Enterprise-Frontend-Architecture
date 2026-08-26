@@ -1,0 +1,35 @@
+{
+  "$description": "WGB color design tokens. Platform-agnostic source of truth referenced in Chapter 6 (theming) and Chapter 7 (design tokens, cross-brand consistency). Consumed by libs/design-system to generate CSS custom properties, the Storybook theme, and the Tailwind-equivalent scale used by customer-portal and marketing-site.",
+  "brand": {
+    "navy-900": { "value": "#0B2545", "role": "primary / shield fill / headings" },
+    "navy-700": { "value": "#123362", "role": "primary hover / gradients" },
+    "navy-500": { "value": "#2C4A75", "role": "links, secondary emphasis" },
+    "gold-500": { "value": "#D4AF37", "role": "accent / CTA / growth indicators" },
+    "gold-300": { "value": "#E7CB78", "role": "accent hover / highlights" }
+  },
+  "neutral": {
+    "ink-900": { "value": "#0F172A", "role": "body text" },
+    "slate-600": { "value": "#4B5768", "role": "secondary text, captions" },
+    "slate-400": { "value": "#AEB8C4", "role": "disabled text, borders on dark" },
+    "slate-200": { "value": "#E2E6EA", "role": "borders, dividers" },
+    "slate-100": { "value": "#F5F7FA", "role": "surface / page background" },
+    "white": { "value": "#FFFFFF", "role": "surface on dark, cards" }
+  },
+  "semantic": {
+    "success-600": { "value": "#1E8E5A", "role": "credit / positive transaction" },
+    "success-100": { "value": "#E4F5EC", "role": "success surface" },
+    "danger-600": { "value": "#C4322F", "role": "debit / failed transaction, errors" },
+    "danger-100": { "value": "#FBE7E6", "role": "error surface" },
+    "warning-600": { "value": "#B8860B", "role": "pending / needs attention" },
+    "warning-100": { "value": "#FBF1DA", "role": "warning surface" },
+    "info-600": { "value": "#1D6FB8", "role": "informational" },
+    "info-100": { "value": "#E4F0FB", "role": "informational surface" }
+  },
+  "dark-mode": {
+    "surface-base": { "value": "#0B1220" },
+    "surface-raised": { "value": "#141C2E" },
+    "text-primary": { "value": "#F5F7FA" },
+    "text-secondary": { "value": "#AEB8C4" },
+    "border": { "value": "#243146" }
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "off_001", "customerId": "cus_001", "title": "Boost your Rainy Day Savings rate", "description": "Move to WGB's tiered savings plan and earn up to 4.1% APY on balances over $10,000.", "category": "savings", "expiresAt": "2026-09-30T00:00:00Z" },
+  { "id": "off_002", "customerId": "cus_001", "title": "Pre-approved: WGB Travel Rewards Card", "description": "You're pre-approved based on your account history - no hard credit check to view your offer.", "category": "credit", "expiresAt": "2026-08-31T00:00:00Z" },
+  { "id": "off_003", "customerId": "cus_002", "title": "EU Green Mortgage rate discount", "description": "Energy-efficient home purchases qualify for a 0.25% rate reduction this quarter.", "category": "investment", "expiresAt": "2026-10-15T00:00:00Z" },
+  { "id": "off_004", "customerId": "cus_003", "title": "Home savings goal is 68% funded", "description": "At your current pace, 'Goal: New Home' reaches its target in 14 months. Add SGD 200/mo to reach it in 9.", "category": "savings", "expiresAt": "2026-12-31T00:00:00Z" },
+  { "id": "off_005", "customerId": "cus_004", "title": "Travel insurance for your upcoming trip", "description": "Recent airline charges suggest an upcoming trip - add WGB TravelSafe coverage in one tap.", "category": "insurance", "expiresAt": "2026-08-15T00:00:00Z" }
+]

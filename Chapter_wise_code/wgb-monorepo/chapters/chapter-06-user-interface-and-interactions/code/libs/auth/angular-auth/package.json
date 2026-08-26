@@ -1,0 +1,13 @@
+{
+  "name": "@wgb/auth-angular",
+  "version": "0.1.0",
+  "description": "OAuth2/OIDC + JWT session handling for employee-dashboard. Mirrors the session contract in @wgb/auth-react intentionally (framework-specific implementations, shared shape) rather than a cross-framework runtime dependency - see Chapter 2's 'Framework: Angular and React services (depending on the consuming app)' note.",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "@angular/core": "^19.0.0",
+    "rxjs": "^7.8.1"
+  }
+}

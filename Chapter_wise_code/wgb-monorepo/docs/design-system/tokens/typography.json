@@ -1,0 +1,29 @@
+{
+  "$description": "WGB typography tokens. Referenced by libs/design-system. Inter is used across all three apps (customer-portal, employee-dashboard, marketing-site) for a single, consistent voice across frameworks, per Chapter 7's cross-product consistency guidance.",
+  "fontFamily": {
+    "base": { "value": "'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" },
+    "mono": { "value": "'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" }
+  },
+  "fontWeight": {
+    "regular": { "value": 400 },
+    "medium": { "value": 500 },
+    "semibold": { "value": 600 },
+    "bold": { "value": 700 }
+  },
+  "fontSize": {
+    "xs": { "value": "12px", "lineHeight": "16px" },
+    "sm": { "value": "14px", "lineHeight": "20px" },
+    "base": { "value": "16px", "lineHeight": "24px" },
+    "lg": { "value": "18px", "lineHeight": "28px" },
+    "xl": { "value": "20px", "lineHeight": "28px" },
+    "2xl": { "value": "24px", "lineHeight": "32px" },
+    "3xl": { "value": "30px", "lineHeight": "38px" },
+    "4xl": { "value": "36px", "lineHeight": "44px" }
+  },
+  "letterSpacing": {
+    "tight": { "value": "-0.01em" },
+    "normal": { "value": "0" },
+    "wide": { "value": "0.05em" },
+    "eyebrow": { "value": "0.15em" }
+  }
+}

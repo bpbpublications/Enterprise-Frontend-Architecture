@@ -1,0 +1,11 @@
+.dashboard {
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+
+  &__card {
+    background: var(--wgb-color-neutral-white, #fff);
+    border: 1px solid var(--wgb-color-neutral-slate-200, #e2e6ea);
+    border-radius: var(--wgb-radius-lg, 12px);
+    padding: var(--wgb-space-6, 24px);
+    margin-top: var(--wgb-space-4, 16px);
+  }
+}

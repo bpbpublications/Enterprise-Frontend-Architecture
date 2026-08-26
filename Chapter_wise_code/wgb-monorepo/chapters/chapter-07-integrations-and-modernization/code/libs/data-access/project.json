@@ -1,0 +1,22 @@
+{
+  "name": "data-access",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/data-access/src",
+  "tags": ["scope:shared", "type:data-access"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "outputPath": "dist/libs/data-access",
+        "main": "libs/data-access/src/index.ts",
+        "tsConfig": "libs/data-access/tsconfig.lib.json"
+      }
+    },
+    "seed": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsx libs/data-access/src/seed.ts" }
+    },
+    "lint": { "executor": "@nx/eslint:lint" }
+  }
+}

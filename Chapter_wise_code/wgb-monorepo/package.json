@@ -1,0 +1,62 @@
+{
+  "name": "wgb-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "World Global Bank (WGB) - reference monorepo accompanying the book 'Enterprise Frontend Architecture' by Sagar Kulkarni (BPB Publications).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11.0 <23",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "prepare": "husky install || true",
+    "graph": "nx graph",
+    "affected:build": "nx affected --target=build",
+    "affected:test": "nx affected --target=test",
+    "affected:lint": "nx affected --target=lint",
+    "build:all": "nx run-many --target=build --all",
+    "test:all": "nx run-many --target=test --all",
+    "lint:all": "nx run-many --target=lint --all",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,scss,css}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,scss,css}\"",
+    "customer-portal:dev": "nx serve customer-portal",
+    "employee-dashboard:dev": "nx serve employee-dashboard",
+    "marketing-site:dev": "nx dev marketing-site",
+    "storybook": "nx storybook design-system"
+  },
+  "devDependencies": {
+    "nx": "19.5.0",
+    "@nx/workspace": "19.5.0",
+    "@nx/react": "19.5.0",
+    "@nx/angular": "19.5.0",
+    "@nx/next": "19.5.0",
+    "@nx/js": "19.5.0",
+    "@nx/eslint": "19.5.0",
+    "@nx/jest": "19.5.0",
+    "@nx/cypress": "19.5.0",
+    "@nx/storybook": "19.5.0",
+    "cypress": "13.13.0",
+    "typescript": "5.6.3",
+    "eslint": "8.57.0",
+    "prettier": "3.3.2",
+    "husky": "9.0.11",
+    "lint-staged": "15.2.7",
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "29.7.0",
+    "ts-jest": "29.1.5",
+    "@swc/core": "1.6.13",
+    "@swc/jest": "0.2.36",
+    "jest-preset-angular": "14.1.1",
+    "@types/jest": "29.5.12",
+    "@types/node": "20.14.9"
+  },
+  "workspaces": [
+    "apps/*",
+    "libs/*",
+    "libs/auth/*"
+  ],
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": ["eslint --fix", "prettier --write"],
+    "*.{json,md,scss,css}": ["prettier --write"]
+  }
+}

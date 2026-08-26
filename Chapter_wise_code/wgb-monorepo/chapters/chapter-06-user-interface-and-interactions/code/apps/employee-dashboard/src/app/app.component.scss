@@ -1,0 +1,106 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: var(--wgb-font-base, 'Inter', sans-serif);
+  background-color: var(--wgb-color-neutral-slate-100, #f5f7fa);
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background-color: var(--wgb-color-brand-navy-900, #0b2545);
+    color: #fff;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+  }
+
+  &__nav-toggle {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  &__body {
+    flex: 1;
+    display: flex;
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    width: 220px;
+    background: #fff;
+    border-right: 1px solid var(--wgb-color-neutral-slate-200, #e2e6ea);
+    transition: width 150ms ease;
+
+    &--collapsed {
+      width: 64px;
+      overflow: hidden;
+    }
+
+    a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: var(--wgb-color-neutral-slate-600, #4b5768);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+
+      &:hover {
+        background-color: var(--wgb-color-neutral-slate-100, #f5f7fa);
+      }
+
+      &.is-active {
+        background-color: var(--wgb-color-brand-navy-900, #0b2545);
+        color: #fff;
+      }
+    }
+  }
+
+  &__content {
+    flex: 1;
+    padding: 32px;
+  }
+}
+
+// Chapter 6: same responsive rule as customer-portal's AppLayout.css -
+// one design system, one breakpoint strategy, applied twice because
+// Angular and React don't share a stylesheet, not because the rule differs.
+@media (max-width: 640px) {
+  .shell__body {
+    flex-direction: column;
+  }
+
+  .shell__nav {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--wgb-color-neutral-slate-200, #e2e6ea);
+
+    &--collapsed {
+      width: 100%;
+    }
+  }
+
+  .shell__content {
+    padding: 16px;
+  }
+}

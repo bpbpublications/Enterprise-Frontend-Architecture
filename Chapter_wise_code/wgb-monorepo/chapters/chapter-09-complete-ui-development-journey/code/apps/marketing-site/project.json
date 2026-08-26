@@ -1,0 +1,27 @@
+{
+  "name": "marketing-site",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/marketing-site/src",
+  "tags": ["scope:marketing-site", "type:app", "scope:react"],
+  "targets": {
+    "build": {
+      "executor": "@nx/next:build",
+      "outputs": ["{options.outputPath}"],
+      "options": { "outputPath": "dist/apps/marketing-site" }
+    },
+    "dev": {
+      "executor": "@nx/next:server",
+      "options": { "buildTarget": "marketing-site:build", "dev": true, "port": 3000 }
+    },
+    "start": {
+      "executor": "@nx/next:server",
+      "options": { "buildTarget": "marketing-site:build", "dev": false, "port": 3000 }
+    },
+    "lint": { "executor": "@nx/eslint:lint" },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "options": { "jestConfig": "apps/marketing-site/jest.config.ts" }
+    }
+  }
+}

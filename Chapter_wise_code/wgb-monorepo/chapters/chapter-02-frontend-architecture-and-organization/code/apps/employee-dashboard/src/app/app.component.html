@@ -1,0 +1,29 @@
+<div class="shell">
+  <header class="shell__header">
+    <div class="shell__brand">
+      <img src="favicon.svg" alt="" width="28" height="28" />
+      <span>WGB &middot; Employee Dashboard</span>
+    </div>
+    <button
+      type="button"
+      class="shell__nav-toggle"
+      (click)="toggleNav()"
+      [attr.aria-pressed]="isNavCollapsed()"
+    >
+      {{ isNavCollapsed() ? 'Expand nav' : 'Collapse nav' }}
+    </button>
+  </header>
+
+  <div class="shell__body">
+    <nav class="shell__nav" [class.shell__nav--collapsed]="isNavCollapsed()" aria-label="Primary">
+      <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }">
+        Dashboard
+      </a>
+      <a routerLink="/cases" routerLinkActive="is-active">Customer Cases</a>
+    </nav>
+
+    <main class="shell__content">
+      <router-outlet />
+    </main>
+  </div>
+</div>

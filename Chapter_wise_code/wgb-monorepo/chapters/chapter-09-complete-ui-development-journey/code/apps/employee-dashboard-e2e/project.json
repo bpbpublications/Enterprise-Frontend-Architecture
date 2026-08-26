@@ -1,0 +1,23 @@
+{
+  "name": "employee-dashboard-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/employee-dashboard-e2e/src",
+  "tags": ["scope:employee-dashboard", "type:e2e"],
+  "implicitDependencies": ["employee-dashboard"],
+  "targets": {
+    "e2e": {
+      "executor": "@nx/cypress:cypress",
+      "options": {
+        "cypressConfig": "apps/employee-dashboard-e2e/cypress.config.ts",
+        "devServerTarget": "employee-dashboard:serve",
+        "testingType": "e2e"
+      },
+      "configurations": {
+        "ci": {
+          "devServerTarget": "employee-dashboard:serve:production"
+        }
+      }
+    }
+  }
+}

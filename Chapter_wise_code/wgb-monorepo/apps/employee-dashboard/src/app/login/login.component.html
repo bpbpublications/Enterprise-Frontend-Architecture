@@ -1,0 +1,20 @@
+<div class="login">
+  <div class="login__card">
+    <h1>WGB Staff Sign-in</h1>
+    <form (ngSubmit)="submit()">
+      <label for="name">Full name</label>
+      <input id="name" name="name" [(ngModel)]="name" placeholder="e.g. Rachel Kim" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" [(ngModel)]="password" required />
+
+      @if (error()) {
+        <p class="login__error" role="alert">{{ error() }}</p>
+      }
+
+      <button type="submit" [disabled]="isSubmitting()">
+        {{ isSubmitting() ? 'Signing in…' : 'Sign in' }}
+      </button>
+    </form>
+  </div>
+</div>
